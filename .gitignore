@@ -1,0 +1,77 @@
+# ===============================
+# PYTHON
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+*.pyc
+
+# ===============================
+# VIRTUAL ENVIRONMENTS
+# ===============================
+.venv/
+venv/
+env/
+ENV/
+
+# ===============================
+# JUPYTER
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# HUGGING FACE / TRANSFORMERS
+# ===============================
+peft_outputs_*/
+*.bin
+*.pt
+*.safetensors
+
+# Hugging Face cache (local)
+cache/
+.huggingface/
+huggingface/
+
+# ===============================
+# DATASETS
+# ===============================
+*.csv
+*.tsv
+*.json
+*.parquet
+*.arrow
+*.pickle
+*.pkl
+
+# ===============================
+# TORCH CHECKPOINTS
+# ===============================
+checkpoints/
+runs/
+events.out.tfevents*
+
+# ===============================
+# VS CODE
+# ===============================
+.vscode/
+*.code-workspace
+
+# ===============================
+# SYSTEM FILES
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# LOG FILES
+# ===============================
+*.log
+
+# ===============================
+# ENVIRONMENT VARIABLES
+# ===============================
+.env
+.env.*
